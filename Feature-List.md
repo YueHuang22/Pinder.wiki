@@ -1,6 +1,6 @@
 # Feature List
 
-Pinder is a website for dog owners to find playdates for their dogs and share about their dogs.
+
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
