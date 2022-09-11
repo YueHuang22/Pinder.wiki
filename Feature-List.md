@@ -1,12 +1,8 @@
-# Feature List
-
-
-
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like creating pets and posts).
+* Users can't use certain features without logging in (like creating a dog profile and schedule a playdate).
 * Logged in users are directed to dogs page which displays all the dogs available for playdate.
 * Logged out users are directed to the splash page.
 
