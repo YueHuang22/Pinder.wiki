@@ -1,4 +1,4 @@
-# Wireframes
+# My wireframes inspiration: Petfinder
 
 ### Splash Page
 ![Screen Shot 2022-08-29 at 17 49 25](https://user-images.githubusercontent.com/93162290/187305371-368e6532-618d-4c62-b9e2-ec1e2f3451d4.png)
