@@ -1,33 +1,31 @@
-# User Stories
-
 ## Users
 
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+  * When I'm on the `/sign-up` page:
+    * I would like to be able to enter my email, name, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
+      * So that I can seamlessly access the site's functionality.
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to log me in upon successful completion of the log-in form.
+      * So that I can seamlessly access the site's functionality.
+  * When I enter invalid data on the log-in form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on the `/login` page to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on the `/login` page:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -44,20 +42,20 @@
 
 * As a logged in user, I want to be able to create new dog profile.
   * When I'm on the `/dogs` page:
-    * I can write and submit a new dog profile.
+    * I can write and submit a new dog form.
       * So that I can share my dog profile with other users.
 
 ### Viewing dog profile
 
-* As a logged in _or_ logged out user, I want to be able to view other dog profile pages.
+* As a logged in user, I want to be able to view other dogs' profile pages.
   * When I'm on the `/dogs` page:
-    * I can view different dog profiles.
+    * I can view different dogs' profiles.
       * So that I can read and interact with different dogs.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific dog profile.
+* As a logged in user, I want to be able to view a specific dog profile.
   * When I'm on the `/dogs/:id` page:
-    * I can view the content of the dog profile.
-      * So that I can decide whether to have a playdate with this dog.
+    * I can view the detailed content of that dog.
+      * So that I can decide whether to schedule a playdate with this dog.
 
 ### Updating dog profile
 
@@ -68,7 +66,7 @@
 
 ### Deleting dog profile
 
-* As a logged in user, I want to be able to delete my dog profile by clicking a Delete button associated with the profile.
+* As a logged in user, I want to be able to delete my dog profile by clicking a "Delete" button associated with the profile.
   * When I'm on the `/dogs/:id` page:
     * I can click "Delete" to permanently delete a dog profile I have created.
       * So that I can easily remove it when I don't want to find playdates for my dog.
@@ -80,27 +78,26 @@
 
 * As a logged in user, I want to be able to create a playdate.
   * When I'm on the `/dogs/:id` page:
-    * I can write and submit a new dog playdate.
-      * So that I can organize a playdate for my dog.
+    * I can write and submit a new playdate.
+      * So that I can schedule a playdate for my dog.
 
 ### Viewing playdate
 
-* As a logged in _or_ logged out user, I want to be able to view my playdates.
-  * When I'm on the `user/:id/playdates` page:
-    * I can view different playdates.
-      * So that I can better schedule my time.
+* As a logged in user, I want to be able to view my playdates.
+  * When I'm on the `/dogs` page:
+    * I can view all my playdates.
 
 ### Updating playdate
 
 * As a logged in user, I want to be able to edit my playdates.
-  * When I'm on the `user/:id/playdates/:id` page:
+  * When I'm on the `/dogs` page:
     * I can click "Edit" to make permanent changes to playdate I have.
       * So that I can change the time of my dog's playdate.
 
 ### Deleting playdate
 
 * As a logged in user, I want to be able to delete my playdates.
-  * When I'm on the `user/:id/playdates/:id` page:
+  * When I'm on the `/dogs` page:
     * I can click "Delete" to permanently delete the playdate I have.
       * So that I can easily remove it when I can't make it to the playdate.
 
@@ -115,7 +112,7 @@
 
 ### Viewing posts
 
-* As a logged in _or_ logged out user, I want to be able to view posts.
+* As a logged in user, I want to be able to view posts.
   * When I'm on the `user/:id/posts` page:
     * I can view different posts created by that user.
       * So that I can read and interact with the posts.
@@ -145,7 +142,7 @@
 
 ### Viewing comments
 
-* As a logged in _or_ logged out user, I want to be able to view comments on posts.
+* As a logged in user, I want to be able to view comments on posts.
   * When I'm on the `/posts/:id` page:
     * I can view different comments.
       * So that I can read about the post and the comments.
